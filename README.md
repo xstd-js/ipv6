@@ -20,7 +20,7 @@ IPv6 parser and serializer.
 const ipv6 = new IPv6('2001:0db8::ff00:0042:8329');
 
 console.log(ipv6.blocks); // [0x2001, 0x0db8, 0x000, 0x000, 0x000, 0xff00, 0x0042, 0x8329]
-console.log(ipv6.toString()); // '[192.168.1.1](2001:db8::ff00:42:8329)'
+console.log(ipv6.toString()); // '2001:db8::ff00:42:8329'
 ```
 
 ## 📦 Installation
