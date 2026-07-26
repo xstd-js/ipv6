@@ -102,8 +102,6 @@ export class IPv6 {
         blocks = Array.from(input);
       }
 
-      console.log(blocks);
-
       if (
         blocks.length !== 8 ||
         blocks.some(
